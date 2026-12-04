@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="../Global/global.css">
     <link rel="stylesheet" href="index.css">
     <link rel="shortcut icon" href="../img/logoMusicHub.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
 </head>
 
 <body>
@@ -86,9 +89,8 @@
 
                         <div class="banner-button">
                             <button class="botao-ouvir">Ouvir agora</button>
-                            <a href="" class="coracao">
-                                <img src="../img/icones/favoritosIcon.svg" alt="Favoritar">
-                            </a>
+                                <button class="favorito" type="button" aria-label="Favoritar"><i
+                                    class="fa-regular fa-heart"></i></button>
                         </div>
                     </div>
                 </section>
@@ -99,6 +101,14 @@
                             <h3>Top artistas</h3>
                             <a href="">Ver todos -></a>
                         </div>
+
+                        <div class="card-fundo">
+                            <div class="cantores">
+                                <a href="">
+                                    <img src="../img/henriqueEJuliano.png" alt="">
+                                    Ariana Grande
+                                </a>
+                            </div>
 
                         <div class="card-fundo">
                             <div class="cantores">
@@ -553,6 +563,7 @@
     </div>
 
     <script src="../Global/global.js"></script>
+    <script src="../Home/index.js"></script>
 </body>
 
 </html>
