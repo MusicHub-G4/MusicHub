@@ -6,7 +6,7 @@
     background-position: right center;
     
     width: 100%;
-    min-height: calc(100vh - var(--altura-header));
+    min-height: calc(100vh - var(--altura-header)); 
 
     padding: 40px 15%;
 
