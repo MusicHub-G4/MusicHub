@@ -16,10 +16,46 @@
 <body>
     <header class="header">
         <input type="text" placeholder="Buscar" id="input-buscar">
-        <a href="" id="menu">
+        <a href="#meuModal" id="menu">
             <img id="menu-img" src="../img/icones/menu.svg" alt="Menu">
         </a>
     </header>
+
+    <div id="meuModal" class="modal">
+        <!-- Fundo invisível/escuro que cobre a tela inteira -->
+        <a href="#" class="modal-fundo"></a>
+
+        <!-- Conteúdo do modal (fica por cima do fundo) -->
+        <div class="modal-coisas">
+            <a href="#" class="btn-fechar"><img src="../img/icones/fecharMenu.svg" alt=""></a>
+            <div class="nav-modal">
+                <img src="../img/LogoMusicHub.png" alt="">
+                <a href="../Configurações/configuracao.html" class="item-menu">
+                    <img src="../img/icones/engrenagem.svg" alt="">
+                    <p>Configurações</p>
+                </a>
+                <a href="../Perfil/perfil.html" class="item-menu">
+                    <img src="../img/icones/user.svg" alt="">
+                    <p>Perfil</p>
+                </a>
+                <a href="" class="item-menu">
+                    <img src="../img/icones/assinatura.svg" alt="">
+                    <p>Assinaturas</p>
+                </a>
+                <a href="../Termos/termo.html" class="item-menu">
+                    <img src="../img/icones/suporte.svg" alt="">
+                    <p>Suporte</p>
+                </a>
+                <a href="../Visitantes/visitantes.html" class="item-menu">
+                    <img src="../img/icones/sair.svg" alt="">
+                    <p>Sair</p>
+                </a>
+                <a href="">
+
+                </a>
+            </div>
+        </div>
+    </div>
 
     <aside>
         <div class="topo">
@@ -32,15 +68,15 @@
                 <img src="../img/icones/exploreIcon.svg" alt="">
                 <span>Explore</span>
             </a>
-            <a href="../Generos/genero.html" class="item-menu">
+            <a href="#generos" class="item-menu">
                 <img src="../img/icones/generoIcon.svg" alt="">
                 <span>Gênero</span>
             </a>
-            <a href="../Álbuns/albuns.html" class="item-menu">
+            <a href="#albuns" class="item-menu">
                 <img src="../img/icones/albunsIcon.svg" alt="">
                 <span>Álbuns</span>
             </a>
-            <a href="../Artistas/artistas.html" class="item-menu">
+            <a href="#artistas" class="item-menu">
                 <img src="../img/icones/artistasIcon.svg" alt="">
                 <span>Artistas</span>
             </a>
@@ -559,7 +595,6 @@
                 </div>
             </footer>
 
-        </div>
     </div>
 
     <script src="../Global/global.js"></script>

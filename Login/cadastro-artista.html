@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro de Artista</title>
+
+    <link rel="stylesheet" href="../Global/global.css">
+    <link rel="stylesheet" href="login-cadastro.css">
+    <link rel="shortcut icon" href="../img/logoMusicHub.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="tela-login">
+
+        <!-- CABEÇALHO -->
+        <div class="cabecalho">
+
+            <a href="">
+                <img src="/img/Logo Quad.png" alt="Logo do MusicHub">
+            </a>
+
+            <div class="texto-cabecalho-cadastro">
+                <div class="texto-cabecalho">
+                    <h1>Cadastrar Artista</h1>
+                </div>
+            </div>
+
+        </div>
+
+
+        <form action="#" class="formulario-cadastroArtista">
+
+            <!--==================================================
+                         PERFIL ARTÍSTICO
+            ==================================================-->
+            
+            <section class="perfil-artistico">
+                
+                <h2>Perfil Artístico</h2>
+                
+                <h3>Personalize seu perfil</h3>
+    
+                <p>
+                    Adicione uma foto e um banner para deixar
+                    seu perfil com a sua identidade.
+                </p>
+
+                <!-- PERSONALIZAÇÃO DO PERFIL -->
+
+                <div class="personalizacao-perfil">
+
+                    <!-- Banner -->
+
+                    <div class="banner-cadastro">
+                        
+                        <input
+                        type="file"
+                        id="banner-perfil"
+                            accept="image/*"
+                        >
+
+                        <label for="banner-perfil" class="adicionar-banner">
+                            <i class="fa-solid fa-camera"></i>
+                            Adicionar banner
+                        </label>
+
+                    </div>
+
+
+                    <!-- Foto de perfil -->
+
+                    <div class="foto-perfil-cadastro">
+
+                        <input
+                            type="file"
+                            id="foto-artista"
+                            accept="image/*"
+                        >
+
+                        <label for="foto-artista" class="adicionar-foto">
+
+                            <i class="fa-solid fa-user"></i>
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Texto -->
+
+                    <div class="texto-personalizacao">
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- CAMPOS ARTÍSTICOS -->
+
+                <div class="grade-campos">
+
+                    <div class="campo">
+
+                        <label for="nome-artistico">Nome Artístico</label>
+
+                        <input
+                            type="text"
+                            placeholder="Nome Artístico"
+                            class="input-form"
+                            id="nome-artistico"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="estilo-musical">Estilo Musical</label>
+
+                        <input
+                            type="text"
+                            placeholder="Estilo Musical"
+                            class="input-form"
+                            id="estilo-musical"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="biografia">Biografia</label>
+
+                        <input
+                            type="text"
+                            placeholder="Biografia"
+                            class="input-form"
+                            id="biografia"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="anoDebut">
+                            Ano de início da carreira
+                        </label>
+
+                        <div class="campo-data">
+
+                            <input
+                                type="date"
+                                class="input-form"
+                                id="anoDebut"
+                            >
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!--==================================================
+                       INFORMAÇÕES PESSOAIS
+            ==================================================-->
+
+            <section class="informacoes-pessoais">
+
+                <h2>Informações Pessoais</h2>
+
+                <div class="grade-campos">
+
+                    <div class="campo">
+
+                        <label for="nome">Nome Completo</label>
+
+                        <input
+                            type="text"
+                            placeholder="Nome Completo"
+                            class="input-form"
+                            id="nome"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="cpf">CPF</label>
+
+                        <input
+                            type="text"
+                            placeholder="CPF"
+                            class="input-form"
+                            id="cpf"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="data-nascimento">
+                            Data de Nascimento
+                        </label>
+
+                        <div class="campo-data">
+
+                            <input
+                                type="date"
+                                class="input-form"
+                                id="data-nascimento"
+                            >
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="pais">País</label>
+
+                        <input
+                            type="text"
+                            placeholder="País"
+                            class="input-form"
+                            id="pais"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="email">E-mail</label>
+
+                        <input
+                            type="email"
+                            placeholder="E-mail"
+                            class="input-form"
+                            id="email"
+                        >
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="senha">Senha</label>
+
+                        <input
+                            type="password"
+                            placeholder="Senha"
+                            class="input-form"
+                            id="senha"
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!--==================================================
+                            BOTÕES
+            ==================================================-->
+
+            <div class="botoes">
+
+                <label class="link-termos">
+
+                    <input type="checkbox">
+
+                    Eu concordo com os
+
+                    <a href="/Termos/termo.html">
+                        termos e condições
+                    </a>
+
+                </label>
+
+
+                <button type="submit" class="botao-cadastrar">
+                    CADASTRAR
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

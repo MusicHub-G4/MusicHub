@@ -15,8 +15,8 @@ main {
 /* ======== BOTÃO VOLTAR =============== */
 
 .voltar {
-    margin-bottom: 10px;
-    margin-top: 20px;
+    margin-bottom: 70px;
+    margin-top: 80px;
 }
 
 .botao-voltar {
@@ -45,10 +45,11 @@ main {
 }
 
 .capa-artista {
-    margin-top: auto;
-    width: 90%;
-    height: 90%;
-    overflow: hidden;
+    /* margin-top: auto; */
+    width: 85%;
+    height: 85%;
+    overflow: hidden;  
+      padding-left: 315px;
 }
 
 .capa-artista img {
@@ -62,6 +63,7 @@ main {
     width: 100%;
     padding-top: 25px;
     align-items: center;
+
 }
 
 .nomeMusica h1{
