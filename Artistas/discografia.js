@@ -1,7 +1,4 @@
-// =================================================
-// CARROSSEL 1 - ÁLBUNS
-// =================================================
-
+// ================ CARROSSEL 1==========================
 const imagens = document.querySelector(".albunsGerais");
 const slides = document.querySelectorAll(".album");
 
@@ -14,10 +11,7 @@ const indicadoresContainer =
 let slideAtual = 0;
 let intervalo;
 
-
-// =================================================
-// INDICADORES DO CARROSSEL 1
-// =================================================
+// ================INDICADORES DO CARROSSEL 1===============
 
 slides.forEach((slide, index) => {
 
@@ -46,11 +40,7 @@ slides.forEach((slide, index) => {
 const indicadores =
     document.querySelectorAll(".carrosselIndicadores .indicador");
 
-
-// =================================================
-// ATUALIZA CARROSSEL 1
-// =================================================
-
+// ================ATUALIZA CARROSSEL 1====================================
 function atualizarCarrossel() {
 
     const larguraAlbum = slides[0].offsetWidth;
@@ -75,9 +65,7 @@ function atualizarCarrossel() {
 }
 
 
-// =================================================
-// PRÓXIMO - CARROSSEL 1
-// =================================================
+// ========PRÓXIMO - CARROSSEL 1 ==============================
 
 function proximoSlide() {
 
@@ -93,10 +81,7 @@ function proximoSlide() {
 
 }
 
-
-// =================================================
-// ANTERIOR - CARROSSEL 1
-// =================================================
+// ================ANTERIOR - CARROSSEL 1===========================
 
 function slideAnterior() {
 
@@ -112,10 +97,7 @@ function slideAnterior() {
 
 }
 
-
-// =================================================
-// BOTÕES - CARROSSEL 1
-// =================================================
+// =============== BOTÕES - CARROSSEL 1 ====================
 
 botaoProximo.addEventListener("click", () => {
 
@@ -134,9 +116,7 @@ botaoAnterior.addEventListener("click", () => {
 });
 
 
-// =================================================
-// PASSAGEM AUTOMÁTICA - CARROSSEL 1
-// =================================================
+// ================PASSAGEM AUTOMÁTICA - CARROSSEL 1===================
 
 function iniciarIntervalo() {
 
@@ -157,21 +137,13 @@ function reiniciarIntervalo() {
 
 }
 
-
-// =================================================
-// INICIA CARROSSEL 1
-// =================================================
+// =================INICIA CARROSSEL 1=============================
 
 atualizarCarrossel();
 
 iniciarIntervalo();
 
-
-// =================================================
-// CARROSSEL 2
-// ÁLBUNS DELUXE, SOUNDTRACKS E ESPECIAIS
-// =================================================
-
+// ===============CARROSSEL 2===================================
 const imagens2 =
     document.querySelector(".outrosAlbuns");
 
@@ -190,11 +162,7 @@ const indicadoresContainer2 =
 let slideAtual2 = 0;
 let intervalo2;
 
-
-// =================================================
-// INDICADORES DO CARROSSEL 2
-// =================================================
-
+// ==============INDICADORES DO CARROSSEL 2=====================
 slides2.forEach((slide, index) => {
 
     const indicador2 = document.createElement("div");
@@ -226,9 +194,7 @@ const indicadores2 =
     document.querySelectorAll(".carrosselIndicadores2 .indicador2");
 
 
-// =================================================
-// ATUALIZA CARROSSEL 2
-// =================================================
+// ==============ATUALIZA CARROSSEL 2 ===========
 
 function atualizarCarrossel2() {
 
@@ -255,9 +221,7 @@ function atualizarCarrossel2() {
 }
 
 
-// =================================================
-// PRÓXIMO - CARROSSEL 2
-// =================================================
+// =============== PRÓXIMO - CARROSSEL 2 ======================
 
 function proximoSlide2() {
 
@@ -274,9 +238,7 @@ function proximoSlide2() {
 }
 
 
-// =================================================
-// ANTERIOR - CARROSSEL 2
-// =================================================
+// ================ANTERIOR - CARROSSEL ==========================
 
 function slideAnterior2() {
 
@@ -293,9 +255,7 @@ function slideAnterior2() {
 }
 
 
-// =================================================
-// BOTÕES - CARROSSEL 2
-// =================================================
+// ============= BOTÕES - CARROSSEL 2 =======================
 
 botaoProximo2.addEventListener("click", () => {
 
@@ -314,9 +274,7 @@ botaoAnterior2.addEventListener("click", () => {
 });
 
 
-// =================================================
-// PASSAGEM AUTOMÁTICA - CARROSSEL 2
-// =================================================
+// =============== PASSAGEM AUTOMÁTICA - CARROSSEL 2 ======================
 
 function iniciarIntervalo2() {
 
@@ -338,9 +296,7 @@ function reiniciarIntervalo2() {
 }
 
 
-// =================================================
-// INICIA CARROSSEL 2
-// =================================================
+// ============ INICIA O CARROSSEL 2 ======================
 
 atualizarCarrossel2();
 
