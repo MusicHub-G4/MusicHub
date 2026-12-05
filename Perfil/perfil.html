@@ -1,72 +1,242 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil</title>
-    <link rel="stylesheet" href="perfil.css">
-    <link rel="shortcut icon" href="../img/logoMusicHub.png" type="image/x-icon">
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Perfil | MusicHub</title>
+
+    <link rel="stylesheet" href="../Global/global.css">
+    <link rel="stylesheet" href="perfil.css">
+</head>
+
 <body>
 
-    <main class="perfil-container">
+    <main class="pagina">
 
-        <header class="cabecalho">
+        <!-- CABEÇALHO -->
+        <header class="cabecalho"> 
+            
+            <nav class="menu">
+                <a href="#">Início</a>
+                <a href="#">Explorar</a>
+                <a href="#" class="ativo">Meu perfil</a>
 
-          
-         <a href="imagem-voltar">
-                <img src="../img/Logo Quad.png" alt="">
-         </a>
-
-        
-            <h1>Perfil</h1>
-
-        
+                <input type="text" placeholder="Buscar" id="input-buscar">
+                <a href="#meuModal" id="menu">
+                    <img id="menu-img" src="../img/icones/menu.svg" alt="Menu">
+                </a>
+            </nav>
 
         </header>
 
+
+        <!-- PERFIL -->
         <section class="perfil">
 
-    
-            <div class="foto">
+            <div class="capa"></div>
 
-                <div class="foto-perfil"></div>
+            <div class="perfil-info">
 
-            <h2>Nome</h2>
+                <div class="avatar">
+                    <span>♪</span>
+                </div>
+
+                <div class="dados-usuario">
+                    <span class="subtitulo">MEU PERFIL</span>
+
+                    <h1>Seu Nome</h1>
+
+                    <p>
+                        Apaixonado por música e novas descobertas.
+                    </p>
+
+                    <span class="desde">
+                        Membro MusicHub desde 2026
+                    </span>
+                </div>
+
+                <button class="editar">
+                    ✎ Editar perfil
+                </button>
+
+            </div>
 
         </section>
 
 
-    
+        <!-- ESTATÍSTICAS -->
+        <section class="estatisticas">
+
+            <div class="estatistica">
+                <span class="numero">128</span>
+                <span class="descricao">Músicas ouvidas</span>
+            </div>
+
+            <div class="estatistica">
+                <span class="numero">12</span>
+                <span class="descricao">Playlists</span>
+            </div>
+
+            <div class="estatistica">
+                <span class="numero">35</span>
+                <span class="descricao">Artistas favoritos</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABAS -->
         <nav class="abas">
 
-            <a href="#">
-                Músicas mais ouvidas
+            <a href="#musicas" class="selecionada">
+                ♫ Músicas favoritas
             </a>
 
-            <a href="#">
-                Playlists públicas
+            <a href="#playlists">
+                ▤ Playlists
             </a>
 
-            <a href="#">
-                Artistas mais ouvidos
+            <a href="#artistas">
+                ♬ Artistas
             </a>
 
         </nav>
 
 
-        <section class="conteudo">
+        <!-- MÚSICAS -->
+        <section class="conteudo" id="musicas">
 
-        
-              <!-- musicas e palylists -->
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">SUA COLEÇÃO</span>
+                    <h2>Músicas favoritas</h2>
+                </div>
+
+                <a href="#">Ver todas →</a>
+            </div>
+
+
+            <div class="lista-musicas">
+
+                <article class="musica">
+
+                    <div class="capa-musica capa-1">
+                        <span>♫</span>
+                    </div>
+
+                    <div class="info-musica">
+                        <h3>Minha música favorita</h3>
+                        <p>Nome do artista</p>
+                    </div>
+
+                    <span class="duracao">3:45</span>
+
+                </article>
+
+
+                <article class="musica">
+
+                    <div class="capa-musica capa-2">
+                        <span>♫</span>
+                    </div>
+
+                    <div class="info-musica">
+                        <h3>Outra música</h3>
+                        <p>Nome do artista</p>
+                    </div>
+
+                    <span class="duracao">4:12</span>
+
+                </article>
+
+
+                <article class="musica">
+
+                    <div class="capa-musica capa-3">
+                        <span>♫</span>
+                    </div>
+
+                    <div class="info-musica">
+                        <h3>Mais uma música</h3>
+                        <p>Nome do artista</p>
+                    </div>
+
+                    <span class="duracao">2:58</span>
+
+                </article>
+
+            </div>
 
         </section>
+
+
+        <!-- PLAYLISTS -->
+        <section class="conteudo playlists" id="playlists">
+
+            <div class="titulo-secao">
+                <div>
+                    <span class="subtitulo">ORGANIZE SEU SOM</span>
+                    <h2>Minhas playlists</h2>
+                </div>
+            </div>
+
+            <div class="cards-playlist">
+
+                <article class="playlist playlist-1">
+                    <span>♫</span>
+                    <h3>Minhas favoritas</h3>
+                    <p>Playlist pessoal</p>
+                </article>
+
+                <article class="playlist playlist-2">
+                    <span>♫</span>
+                    <h3>Para relaxar</h3>
+                    <p>Playlist pessoal</p>
+                </article>
+
+                <article class="playlist playlist-3">
+                    <span>♫</span>
+                    <h3>Meus momentos</h3>
+                    <p>Playlist pessoal</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+         <footer class="footer">
+            <div class="footer-cima">
+                <img class="logo-footer" src="../img/Logo Quad.png" alt="">
+                <div class="footer-cima-dir">
+                    <h3>Quem somos</h3>
+                    <p></p>
+                    <a href="">Musichub</a>
+                    <a href="">Fale Conosco</a>
+                    <h3>Fique por dentro</h3>
+                    <div class="icones-footer">
+                        <a href=""><img src="../img/icones/Face.svg" alt=""></a>
+                        <a href=""><img src="../img/icones/Instagram.svg" alt=""></a>
+                        <a href=""><img src="../img/icones/Linkedin.svg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+
+            <span class="traco2"></span>
+            <div class="footer-baixo">
+                <p>©MusicHub</p>
+                <div class="esq">
+                    <a href="">Acessibilidade</a>
+                    <a href="">Política de Privacidade</a>
+                </div>
+
+            </div>
+        </footer>
 
     </main>
 
 </body>
-
 </html>
