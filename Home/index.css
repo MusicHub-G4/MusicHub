@@ -179,6 +179,102 @@ article {
 }
 
 /*-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-==-=-=-=-=-=-==-=-=-=-=-=-=-=-=-*/
+.generos-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.card-fundo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+
+    scrollbar-width: none;
+}
+
+.card-fundo::-webkit-scrollbar{
+    display: none;
+}
+
+/* === cada genero === */
+.card-fundo .genero{
+    flex: 0 0 170px;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 30px;
+    scroll-snap-align: start;
+}
+
+.card-fundo .genero a {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* ===== setinhas ===== */
+/* .seta-genero {
+    border: none;
+    background: transparent;
+    color: white;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    padding: 8px;
+    flex-shrink: 0;
+}
+
+.seta-genero:disabled {
+    opacity: 0.3;
+    cursor: default;
+} */
+
+.indicadores-generos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 18px
+}
+
+.indicador-genero {
+    width: 9px;
+    height: 9px;
+    border: none;
+    border-radius: 50%;
+    background-color: #777;
+    cursor: pointer;
+    padding: 0;
+    transition: 0.3s;
+}
+
+.indicador-genero.ativo {
+    width: 23px;
+    border-radius: 10px;
+    background-color: var(--branco);
+}
+
 .rock,
 .rock a {
     background-color: #C6284F;
