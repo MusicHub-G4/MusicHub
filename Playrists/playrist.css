@@ -90,7 +90,7 @@ main {
 }
 
 .organizacao-playlist {
-    margin-top: 50px;
+    margin-top: 90px;
 }
 
 
@@ -101,6 +101,7 @@ main {
     display: flex;
     gap: 12px;
     margin-bottom: 35px;
+    /* margin-top: 50px; */
     flex-wrap: wrap;
 }
 
@@ -174,6 +175,7 @@ main {
     display: grid;
     grid-template-columns: repeat(4, 170px);
     gap: 35px;
+    margin-top: 150px;
 }
 
 

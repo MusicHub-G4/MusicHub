@@ -188,10 +188,23 @@ main {
 
 .favorito:hover {
     background: var(--destaque);
+    color: var(--branco);
 }
 
 .favorito.favoritado {
     color: var(--destaque);
+}
+
+.favorito .favoritado:hover {
+    background: var(--destaque);
+    color: var(--destaque);
+}
+
+.musica .removendo {
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
 }
 
 /* ========== três pontinhos ======== */
