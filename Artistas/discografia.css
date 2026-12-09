@@ -125,12 +125,14 @@ main {
     object-fit: cover;
 }
 
+
 .album h4 {
     display: flex;
     justify-content: center;
 
     margin-top: 20px;
     margin-bottom: 0;
+
 }
 
 .album ul {
@@ -141,6 +143,7 @@ main {
     padding-left: 0;
 
     list-style-position: inside; /* para deixar as bolinhas (marcadores) fora (nesse caso, dentro) da lista*/
+
 }
 
 /* ===== BOTÕES CARROSSEL 1 ===== */
