@@ -1,5 +1,7 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
 
 * {
     margin: 0;
@@ -15,6 +17,7 @@ body {
     background-color: #1e2033;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
 }
 
 a {
@@ -23,93 +26,46 @@ a {
 }
 
 
-/* PÁGINA */
+/* =========================================
+   ESTRUTURA DA PÁGINA
+========================================= */
 
 .pagina {
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    padding: 0 35px;
+    width: calc(100% - 240px);
+    max-width: none;
+
+    margin-left: 240px;
+
+    padding: 80px 35px 0;
+
+    box-sizing: border-box;
 }
 
 
-/* CABEÇALHO */
-
-.cabecalho {
-    height: 85px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    border-bottom: 1px solid #38394a;
-    margin-left: 200px;
-}
-
-#input-buscar {
-    transform: translateX(650px);
-}
-
-#menu-img {
-    width: 30px;
-    position: relative;
-    left: 650px;
-}
-
-
-
-
-.menu {
-    display: flex;
-    gap: 45px;
-}
-
-.menu a {
-    color: #a7a7b5;
-    font-size: 14px;
-}
-
-.menu a:hover,
-.menu .ativo {
-    color: white;
-}
-
-.menu .ativo {
-    border-bottom: 2px solid #c51d50;
-    padding-bottom: 10px;
-}
-
-.usuario-menu {
-    width: 38px;
-    height: 38px;
-
-    border-radius: 50%;
-    background-color: #a71942;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-
-/* PERFIL */
+/* =========================================
+   PERFIL
+========================================= */
 
 .perfil {
+    width: 100%;
     margin-top: 35px;
 }
 
+
+/* CAPA */
+
 .capa {
+    width: 100%;
     height: 160px;
 
     border-radius: 12px;
 
-    background:
-        linear-gradient(
-            90deg,
-            #50162f,
-            #24263c,
-            #7e173c
-        );
+    background: linear-gradient(
+        90deg,
+        #50162f,
+        #24263c,
+        #7e173c
+    );
 
     position: relative;
     overflow: hidden;
@@ -126,6 +82,9 @@ a {
     color: rgba(255,255,255,0.06);
 }
 
+
+/* INFORMAÇÕES DO PERFIL */
+
 .perfil-info {
     display: flex;
     align-items: center;
@@ -137,7 +96,13 @@ a {
     margin-top: -65px;
 
     position: relative;
+    z-index: 1;
+
+    width: 100%;
 }
+
+
+/* FOTO DE PERFIL */
 
 .avatar {
     width: 130px;
@@ -162,14 +127,20 @@ a {
     font-size: 55px;
 }
 
+
+/* DADOS DO USUÁRIO */
+
 .dados-usuario {
     padding-top: 85px;
+    min-width: 0;
 }
 
 .subtitulo {
     color: #e34470;
+
     font-size: 11px;
     font-weight: bold;
+
     letter-spacing: 2px;
 }
 
@@ -180,6 +151,7 @@ a {
 
 .dados-usuario p {
     color: #b6b6c4;
+
     font-size: 14px;
     margin-bottom: 8px;
 }
@@ -189,27 +161,25 @@ a {
     font-size: 12px;
 }
 
+
+/* BOTÃO EDITAR */
+
 .editar {
     margin-left: auto;
+    flex-shrink: 0;
 
     padding: 12px 20px;
-
-    background: transparent;
-
-    border: 1px solid #a71942;
-    border-radius: 7px;
 
     color: white;
 
     cursor: pointer;
-}
-
-.editar:hover {
-    background-color: #a71942;
+    transition: 0.3s;
 }
 
 
-/* ESTATÍSTICAS */
+/* =========================================
+   ESTATÍSTICAS
+========================================= */
 
 .estatisticas {
     display: flex;
@@ -235,11 +205,15 @@ a {
 }
 
 
-/* ABAS */
+/* =========================================
+   ABAS
+========================================= */
 
 .abas {
     display: flex;
     gap: 35px;
+
+    width: 100%;
 
     border-bottom: 1px solid #38394a;
 
@@ -250,8 +224,11 @@ a {
     padding: 15px 5px;
 
     color: #a7a7b5;
+
     font-size: 14px;
     white-space: nowrap;
+
+    transition: 0.2s;
 }
 
 .abas a:hover,
@@ -264,9 +241,12 @@ a {
 }
 
 
-/* CONTEÚDO */
+/* =========================================
+   CONTEÚDO DAS SEÇÕES
+========================================= */
 
 .conteudo {
+    width: 100%;
     padding: 35px 5px;
 }
 
@@ -289,7 +269,9 @@ a {
 }
 
 
-/* MÚSICAS */
+/* =========================================
+   MÚSICAS FAVORITAS
+========================================= */
 
 .lista-musicas {
     display: flex;
@@ -300,6 +282,7 @@ a {
 .musica {
     display: flex;
     align-items: center;
+
     gap: 17px;
 
     padding: 12px;
@@ -318,6 +301,8 @@ a {
 .capa-musica {
     width: 55px;
     height: 55px;
+
+    flex-shrink: 0;
 
     border-radius: 7px;
 
@@ -342,6 +327,7 @@ a {
 
 .info-musica {
     flex: 1;
+    min-width: 0;
 }
 
 .info-musica h3 {
@@ -360,12 +346,14 @@ a {
 }
 
 
-/* PLAYLISTS */
+/* =========================================
+   PLAYLISTS
+========================================= */
 
 .cards-playlist {
     display: grid;
 
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 
     gap: 20px;
 }
@@ -416,30 +404,44 @@ a {
 }
 
 
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
 
-/* RESPONSIVIDADE */
+@media (max-width: 1100px) {
+
+    .pagina {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .perfil-info {
+        gap: 18px;
+        padding: 0 15px;
+    }
+
+    .dados-usuario h1 {
+        font-size: 26px;
+    }
+
+    .cards-playlist {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 
 @media (max-width: 768px) {
 
     .pagina {
-        padding: 0 20px;
-    }
-
-    .cabecalho {
-        height: 75px;
-    }
-
-    .menu {
-        gap: 15px;
-    }
-
-    .menu a {
-        font-size: 12px;
+        width: calc(100% - 240px);
+        margin-left: 240px;
+        padding: 80px 20px 0;
     }
 
     .perfil-info {
         padding: 0 10px;
         gap: 15px;
+        flex-wrap: wrap;
     }
 
     .avatar {
@@ -447,8 +449,16 @@ a {
         height: 105px;
     }
 
+    .dados-usuario {
+        padding-top: 65px;
+    }
+
     .dados-usuario h1 {
         font-size: 24px;
+    }
+
+    .editar {
+        margin-left: 0;
     }
 
     .estatisticas {
@@ -456,42 +466,30 @@ a {
         margin-left: 10px;
     }
 
-    .cards-playlist {
-        grid-template-columns: repeat(2, 1fr);
+    .numero {
+        font-size: 22px;
     }
 
+    .descricao {
+        font-size: 11px;
+    }
+
+    .abas {
+        gap: 18px;
+        overflow-x: auto;
+    }
+
+    .cards-playlist {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 
 @media (max-width: 480px) {
 
     .pagina {
-        padding: 0 15px;
-    }
-
-    .cabecalho {
-        height: 70px;
-    }
-
-    .logo {
-        font-size: 17px;
-    }
-
-    .logo-icone {
-        width: 34px;
-        height: 34px;
-    }
-
-    .menu {
-        gap: 12px;
-    }
-
-    .menu a {
-        font-size: 11px;
-    }
-
-    .usuario-menu {
-        display: none;
+        padding-left: 15px;
+        padding-right: 15px;
     }
 
     .capa {
@@ -499,7 +497,6 @@ a {
     }
 
     .perfil-info {
-        flex-wrap: wrap;
         margin-top: -45px;
     }
 
@@ -522,7 +519,6 @@ a {
     }
 
     .editar {
-        margin-left: 0;
         padding: 10px 14px;
     }
 
@@ -542,7 +538,6 @@ a {
 
     .abas {
         gap: 18px;
-        overflow-x: auto;
     }
 
     .abas a {
