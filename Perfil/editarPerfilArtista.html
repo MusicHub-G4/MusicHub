@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Perfil - Artista | MusicHub</title>
+
+    <link rel="stylesheet" href="../Global/global.css">
+    <link rel="stylesheet" href="editarPerfil.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <input type="text" placeholder="Buscar" id="input-buscar">
+
+        <a href="#meuModal" id="menu">
+            <img id="menu-img" src="../img/icones/menu.svg" alt="Menu">
+        </a>
+    </header>
+
+    <!-- MODAL DO MENU -->
+    <div id="meuModal" class="modal">
+        <a href="#" class="modal-fundo"></a>
+
+        <div class="modal-coisas">
+            <a href="#" class="btn-fechar">
+                <img src="../img/icones/fecharMenu.svg" alt="Fechar menu">
+            </a>
+
+            <div class="nav-modal">
+                <img src="../img/LogoMusicHub.png" alt="MusicHub">
+
+                <a href="../Configurações/configuracao.html" class="item-menu">
+                    <img src="../img/icones/engrenagem.svg" alt="">
+                    <p>Configurações</p>
+                </a>
+
+                <a href="../Perfil/perfil.html" class="item-menu">
+                    <img src="../img/icones/user.svg" alt="">
+                    <p>Perfil</p>
+                </a>
+
+                <a href="" class="item-menu">
+                    <img src="../img/icones/assinatura.svg" alt="">
+                    <p>Assinaturas</p>
+                </a>
+
+                <a href="../Suporte/suporte.html" class="item-menu">
+                    <img src="../img/icones/suporte.svg" alt="">
+                    <p>Suporte</p>
+                </a>
+
+                <a href="../Visitantes/visitantes.html" class="item-menu">
+                    <img src="../img/icones/sair.svg" alt="">
+                    <p>Sair</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ASIDE -->
+    <aside>
+        <div class="topo">
+            <h1>MusicHub</h1>
+        </div>
+
+        <div class="conteudo">
+            <h3 class="item-menu">Menu</h3>
+
+            <a href="../Home/index.html" class="item-menu">
+                <img src="../img/icones/exploreIcon.svg" alt="">
+                <span>Explore</span>
+            </a>
+
+            <a href="#generos" class="item-menu">
+                <img src="../img/icones/generoIcon.svg" alt="">
+                <span>Gênero</span>
+            </a>
+
+            <a href="#albuns" class="item-menu">
+                <img src="../img/icones/albunsIcon.svg" alt="">
+                <span>Álbuns</span>
+            </a>
+
+            <a href="#artistas" class="item-menu">
+                <img src="../img/icones/artistasIcon.svg" alt="">
+                <span>Artistas</span>
+            </a>
+
+            <a href="../Social/social.html" class="item-menu">
+                <img src="../img/icones/socialIcon.svg" alt="">
+                <span>Social</span>
+            </a>
+
+            <h3 class="item-menu">Biblioteca</h3>
+
+            <a href="" class="item-menu">
+                <img src="../img/icones/recentesIcon.svg" alt="">
+                <span>Recentes</span>
+            </a>
+
+            <a href="../Playrists/playrist.html" class="item-menu">
+                <img src="../img/icones/baixadosIcon.svg" alt="">
+                <span>Baixados</span>
+            </a>
+
+            <a href="../Playrists/playrist.html" class="item-menu">
+                <img src="../img/icones/favoritosIcon.svg" alt="">
+                <span>Favoritos</span>
+            </a>
+
+            <h3 class="item-menu">Playlists</h3>
+
+            <a href="" class="item-menu">
+                <img src="../img/icones/favoritosIcon.svg" alt="">
+                <span>Favoritos</span>
+            </a>
+
+            <a href="" class="item-menu">
+                <img src="../img/icones/iconePlayrist.png" alt="">
+                <span>Playlist 1</span>
+            </a>
+
+            <a href="" class="item-menu">
+                <img src="../img/icones/iconePlayrist.png" alt="">
+                <span>Playlist 2</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina">
+        <section class="editar-perfil">
+            <!-- TÍTULO -->
+            <div class="editar-topo">
+                <span class="subtitulo">CONFIGURAÇÕES DA CONTA</span>
+                <h1>Editar perfil</h1>
+                <p>
+                    Atualize suas informações e personalize sua conta no MusicHub.
+                </p>
+            </div>
+
+            <!-- FORMULÁRIO -->
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <!-- FOTO DE PERFIL -->
+                <section class="edit-card">
+                    <div class="edit-titulo">
+                        <h2>Foto de perfil</h2>
+                        <p>
+                            Escolha uma imagem para representar você.
+                        </p>
+                    </div>
+
+                    <div class="foto-conteudo">
+                        <div class="foto-preview">
+                            <img id="previewFoto" src="../img/fotoPerfilEx.jpg" alt="Foto de perfil">
+                        </div>
+
+                        <div class="foto-acoes">
+                            <label for="FotoURL" class="btn-foto">
+                                Alterar foto
+                            </label>
+
+                            <input id="FotoURL" name="FotoURL" type="file" accept=".jpg,.jpeg,.png,.webp"
+                                onchange="previewImagem(this, 'previewFoto')">
+
+                            <span class="foto-observacao">
+                                Se não quiser alterar, mantenha sua foto atual.
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BANNER DO ARTISTA -->
+                <section class="edit-card">
+                    <div class="edit-titulo">
+                        <h2>Banner do artista</h2>
+                        <p>
+                            Escolha uma imagem de capa para o seu perfil artístico.
+                        </p>
+                    </div>
+
+                    <div class="foto-conteudo">
+                        <div style="width: 220px; height: 95px; border-radius: 8px; overflow: hidden; border: 2px solid #a71942; display: none;"
+                            id="boxPreviewBanner">
+                            <img id="previewBanner" src="" alt="Banner atual"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+
+                        <div class="foto-acoes">
+                            <label for="BannerURL" class="btn-foto">
+                                Alterar banner
+                            </label>
+
+                            <input id="BannerURL" name="BannerURL" type="file" accept=".jpg,.jpeg,.png,.webp"
+                                onchange="previewImagem(this, 'previewBanner', 'boxPreviewBanner')">
+
+                            <span class="foto-observacao">
+                                Formatos aceitos: .jpg, .jpeg, .png ou .webp.
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- INFORMAÇÕES PESSOAIS -->
+                <section class="edit-card">
+                    <div class="edit-titulo">
+                        <h2>Informações pessoais</h2>
+                        <p>
+                            Altere os dados principais da sua conta.
+                        </p>
+                    </div>
+
+                    <div class="edit-form-grid">
+                        <div class="campo-edit">
+                            <label for="Nome">Nome completo</label>
+                            <input id="Nome" name="Nome" type="text" placeholder="Digite seu nome completo" maxlength="45"
+                                required>
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="Email">E-mail</label>
+                            <input id="Email" name="Email" type="email" placeholder="seuemail@exemplo.com" maxlength="100"
+                                required>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- INFORMAÇÕES ARTÍSTICAS -->
+                <section class="edit-card">
+                    <div class="edit-titulo">
+                        <h2>Perfil artístico</h2>
+                        <p>
+                            Atualize as informações públicas e profissionais do seu perfil.
+                        </p>
+                    </div>
+
+                    <div class="edit-form-grid">
+                        <div class="campo-edit">
+                            <label for="NomeArtistico">Nome artístico</label>
+                            <input id="NomeArtistico" name="NomeArtistico" type="text" placeholder="Seu nome artístico"
+                                maxlength="60">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="EstiloMusical">Estilo musical</label>
+                            <input id="EstiloMusical" name="EstiloMusical" type="text"
+                                placeholder="Ex: Pop, Rock, Trap, MPB..." maxlength="50">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="AnoInicioCarreira">Ano de início da carreira</label>
+                            <input id="AnoInicioCarreira" name="AnoInicioCarreira" type="number" placeholder="Ex: 2020"
+                                min="1900" max="2026">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="CPF">CPF</label>
+                            <input id="CPF" name="CPF" type="text" placeholder="000.000.000-00" maxlength="14">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="Nacionalidade">Nacionalidade</label>
+                            <input id="Nacionalidade" name="Nacionalidade" type="text" placeholder="Ex: Brasileira"
+                                maxlength="50">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="Biografia">Biografia</label>
+                            <input id="Biografia" name="Biografia" type="text"
+                                placeholder="Conte um pouco sobre sua trajetória..." maxlength="500">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SENHA -->
+                <section class="edit-card">
+                    <div class="edit-titulo">
+                        <h2>Alterar senha</h2>
+                        <p>
+                            Deseja trocar sua senha? Preencha os campos abaixo.
+                            Caso contrário, deixe-os vazios.
+                        </p>
+                    </div>
+
+                    <div class="edit-form-grid">
+                        <div class="campo-edit">
+                            <label for="Senha">Nova senha</label>
+                            <input id="Senha" name="Senha" type="password" placeholder="Digite sua nova senha"
+                                minlength="6" autocomplete="new-password">
+                        </div>
+
+                        <div class="campo-edit">
+                            <label for="ConfirmarSenha">Confirmar nova senha</label>
+                            <input id="ConfirmarSenha" name="ConfirmarSenha" type="password"
+                                placeholder="Confirme sua nova senha">
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BOTÕES -->
+                <div class="editar-botoes">
+                    <a href="../Perfil/perfil.html" class="btn-cancelar">
+                        Cancelar
+                    </a>
+
+                    <button type="submit" class="btn-salvar">
+                        Salvar alterações
+                    </button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <div class="body2">
+        <div class="coluna">
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div class="footer-cima">
+                    <img class="logo-footer" src="../img/Logo Quad.png" alt="MusicHub">
+
+                    <div class="footer-cima-dir">
+                        <h3>Quem somos</h3>
+                        <a href="">MusicHub</a>
+                        <a href="">Fale Conosco</a>
+
+                        <h3>Fique por dentro</h3>
+                        <div class="icones-footer">
+                            <a href="">
+                                <img src="../img/icones/Face.svg" alt="Facebook">
+                            </a>
+                            <a href="">
+                                <img src="../img/icones/Instagram.svg" alt="Instagram">
+                            </a>
+                            <a href="">
+                                <img src="../img/icones/Linkedin.svg" alt="LinkedIn">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <span class="traco2"></span>
+
+                <div class="footer-baixo">
+                    <p>©MusicHub</p>
+                    <div class="esq">
+                        <a href="">Acessibilidade</a>
+                        <a href="">Política de Privacidade</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="./editar-perfil-artista.js"></script>
+</body>
+
+</html>
